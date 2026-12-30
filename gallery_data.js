@@ -3,22 +3,22 @@ var GALLERY_CFG = {
   artist: "Marta Vakhtina",
   slides: [
     {
-      img: "rose.jpg",
+      img: "goldrose.jpg",
       year: "2026",
       en: { title: "The Rose", medium: "Original artwork on paper" },
       fr: { title: "La Rose", medium: "Œuvre originale sur papier" }
     },
     {
-      img: "work1.jpg",
+      img: "IMG_20261231_013829.jpg",
       year: "2026",
-      en: { title: "Work I", medium: "Oil on canvas" },
-      fr: { title: "Œuvre I", medium: "Huile sur toile" }
+      en: { title: "Work I", medium: "Original artwork" },
+      fr: { title: "Œuvre I", medium: "Œuvre originale" }
     },
     {
-      img: "work2.jpg",
+      img: "IMG_20261231_013959.jpg",
       year: "2026",
-      en: { title: "Work II", medium: "Oil on canvas" },
-      fr: { title: "Œuvre II", medium: "Huile sur toile" }
+      en: { title: "Work II", medium: "Original artwork" },
+      fr: { title: "Œuvre II", medium: "Œuvre originale" }
     }
   ],
   ui: {
